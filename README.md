@@ -4,6 +4,13 @@ A premium, state-of-the-art Flutter mobile application designed for student clas
 
 ---
 
+## DEMO 
+
+<img width="560" height="1026" alt="Untitled - May 21, 2026 at 10 38 42" src="https://github.com/user-attachments/assets/e995db81-1ea4-468b-95e3-2bb290ac281a" />
+
+
+
+
 ## 📱 Key Features
 
 - **Interactive Dashboard (Home)**
